@@ -48,7 +48,7 @@ export const lessons = [
       </div>
 
       <h3>6. Bonus: Generate Your Headshot with AI</h3>
-      <p>Don't have a budget for a professional photographer? You can use AI to generate a professional headshot. Use the prompt below with tools like Midjourney or Dall-E:</p>
+      <p>Don't have a budget for a professional photographer? You can use AI to generate a professional headshot. Use the prompt below with tools like ChatGpt or Gemini:</p>
     `,
     duration: "12 min read",
     prompt: "Professional LinkedIn headshot of a young African man, wearing a navy blue blazer with a white t-shirt underneath, confident and calm expression, slight natural smile, looking directly at the camera, soft studio lighting, clean neutral light gray or white background, shallow depth of field, sharp facial features, high resolution portrait photography, 4K quality, professional corporate style",
